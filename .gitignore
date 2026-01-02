@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment (Matches your 'venv' folder)
+venv/
+env/
+
+# --- Node.js & Frontend ---
+# Dependencies (Matches your 'node_modules' folder)
+node_modules/
+
+# NPM logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Environment Variables ---
+# IMPORTANT: Never commit secrets or API keys
+.env
+.flaskenv
+
+# --- Operating System & Editor Files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Tailwind/Build Output ---
+# If your tailwind build generates a specific huge file 
+# (e.g., inside static/dist/), add it here.
+# Example: static/css/output.css    
